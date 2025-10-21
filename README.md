@@ -1,5 +1,6 @@
 # Music auto tabber, converts mp3 files to tabs. 
-** usage **
+
+# usage
 python auto_tab_generator.py "filename.mp3" --output FOLDER_NAME -r 0.25
 ( 0.25 = resolution per collum, adjust as needed. ) 
 
